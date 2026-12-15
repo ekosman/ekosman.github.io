@@ -162,16 +162,17 @@
     "assignee": "Robert Bosch GmbH"
   },
   {
-    "id": "US20230101250A1",
+    "id": "US12802425B2",
     "title": "Method for generating a graph structure for training a graph neural network",
-    "year": 2023,
-    "type": "Published application",
+    "year": 2026,
+    "type": "Granted patent",
+    "date": "17 November 2026",
     "inventors": [
       "Eitan Kosman",
       "Dotan Di Castro",
       "Joel Oren"
     ],
-    "url": "https://patents.google.com/patent/US20230101250A1/en",
+    "url": "https://patents.google.com/patent/US12802425B2/en",
     "assignee": "Robert Bosch GmbH"
   },
   {
@@ -202,6 +203,20 @@
       "Yu Yao"
     ],
     "url": "https://patents.google.com/patent/US20240378438A1/en",
+    "assignee": "Robert Bosch GmbH"
+  },
+  {
+    "id": "US20260376849A1",
+    "title": "Computer-Implemented Method for Generating a Control Command for a Machine",
+    "year": 2026,
+    "type": "Published application",
+    "date": "26 November 2026",
+    "inventors": [
+      "Yakov Miron",
+      "Eitan Kosman",
+      "Maxim Dolgov"
+    ],
+    "url": "https://patents.google.com/patent/US20260376849A1/en",
     "assignee": "Robert Bosch GmbH"
   }
 ]
