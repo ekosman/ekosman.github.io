@@ -1,69 +1,69 @@
 {
-  "as_of": "2026-12-15",
+  "as_of": "2026-12-21",
   "source": "https://scholar.google.com/citations?user=c83p77gAAAAJ&hl=en",
-  "citations": 155,
+  "citations": 156,
   "h_index": 6,
   "i10_index": 4,
   "papers": {
     "latent-bridge": {
       "count": 7,
       "url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=7215072998878705583",
-      "as_of": "2026-12-15"
+      "as_of": "2026-12-21"
     },
     "stochasticity": {
       "count": 15,
       "url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=7696117392303176862,999228022907012312",
-      "as_of": "2026-12-15"
+      "as_of": "2026-12-21"
     },
     "motion-risk": {
       "count": 5,
       "url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=18151513460568622823",
-      "as_of": "2026-12-15"
+      "as_of": "2026-12-21"
     },
     "edge": {
       "count": 6,
       "url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=17143982825397459950,17491845723713283552",
-      "as_of": "2026-12-15"
+      "as_of": "2026-12-21"
     },
     "bosch-street": {
       "count": 10,
       "url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=5718214530071201240",
-      "as_of": "2026-12-15"
+      "as_of": "2026-12-21"
     },
     "text-trajectory": {
       "count": 50,
       "url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=1087912709561002658",
-      "as_of": "2026-12-15"
+      "as_of": "2026-12-21"
     },
     "graphvid": {
       "count": 6,
       "url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=10252528211986001834",
-      "as_of": "2026-12-15"
+      "as_of": "2026-12-21"
     },
     "mining": {
       "count": 1,
       "url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=3416991345535982418",
-      "as_of": "2026-12-15"
+      "as_of": "2026-12-21"
     },
     "oil-spills": {
       "count": 35,
       "url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=2931873399735564404",
-      "as_of": "2026-12-15"
+      "as_of": "2026-12-21"
     },
     "lsp": {
       "count": 8,
       "url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=187867757672453606,4118961853186669242",
-      "as_of": "2026-12-15"
+      "as_of": "2026-12-21"
     },
     "vision-forecasting": {
       "count": 1,
       "url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=13364858743660540056",
-      "as_of": "2026-12-15"
+      "as_of": "2026-12-21"
     },
     "sdb": {
       "count": 1,
       "url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=1977486907614531362",
-      "as_of": "2026-12-15"
+      "as_of": "2026-12-21"
     }
   },
   "repositories": [
@@ -187,5 +187,5 @@
       "forks": 0
     }
   ],
-  "github_as_of": "2026-12-15"
+  "github_as_of": "2026-12-21"
 }
